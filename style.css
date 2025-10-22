@@ -1,0 +1,178 @@
+html * {
+    text-align: justify;
+    font-family: "Avenir", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+    /* background-color: rgb(238, 238, 238); */
+}
+
+.container {
+    /* margin-bottom: 50px; */
+    padding: 5rem;
+    background-color: #ffffff;
+    /* padding: 1em; */
+    border: 1em solid transparent;
+    background: linear-gradient(white, white) padding-box,
+        repeating-linear-gradient(-45deg,
+            #f69ec4 0, #f69ec4 12.5%,
+            transparent 0, transparent 25%,
+            #7eb4e2 0, #7eb4e2 37.5%,
+            transparent 0, transparent 50%) 0 / 5em 5em;
+}
+
+.vcard h1.full_name {
+    font-weight: 700;
+    font-size: 300%;
+    color: #555555;
+    display: inline-block;
+    font-family: "Source Sans Pro", "Open Sans", "Century Gothic", CenturyGothic, "Microsoft YaHei New", "Microsoft Yahei", "微软雅黑", 宋体, SimSun, 华文细黑, STXihei, 黑体, SimHei, sans-serif;
+}
+
+.vcard h2.title {
+    font-size: 175%;
+    font-weight: 300;
+}
+
+.vcard ul.contact {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.vcard li {
+    font-size: 95%;
+    overflow: visible;
+    white-space: nowrap;
+    display: inline-block;
+    margin-bottom: 0.25em;
+    display: inline-block;
+    padding-right: 0.3rem;
+    padding-left: 0.3rem;
+    float: left;
+}
+
+.vcard li:not(:last-child) {
+    border-right: 1px solid #dedede;
+}
+
+.relative {
+    position: relative;
+}
+
+h3.header-text {
+    background-color: #ffffff;
+    text-align: center;
+    vertical-align: middle;
+    display: inline-block;
+    margin: 0 2px 0 0;
+    padding: 0 0.5em 0 0;
+    z-index: 2;
+    /* text-transform: uppercase; */
+    color: #555555;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+h3.header-text:after {
+    border-bottom: 5px solid #dedede;
+    content: '';
+    display: block;
+    width: 100%;
+}
+
+.desc-text {
+    margin-bottom: 1.5rem;
+}
+
+.occupation-date {
+    float: right;
+    color: #555555;
+    font-weight: normal;
+}
+
+.skill-rating-box {
+    float: none !important;
+    width: 100% !important;
+}
+
+.skill-rating {
+    list-style: none;
+    padding-left: 0.25em;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.skill-rating-title {
+    color: #555555;
+    font-size: 1.25rem;
+}
+
+.skill-rating-box .skill-rating li {
+    background-color: #555555;
+    -webkit-transform: skewX(-30deg);
+    -ms-transform: skewX(-30deg);
+    -moz-transform-origin: skewX(-30deg);
+    -o-transform-origin: skewX(-30deg);
+    transform: skewX(-30deg);
+    display: inline-block;
+    height: 1em;
+    margin-right: 2%;
+    opacity: 0.2;
+    width: 5%;
+}
+
+.skill-rating-box .skill-rating li.filled {
+    opacity: 1;
+}
+
+.icon{
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.icon-calendar{
+    background: url('img/calendar.png');
+    background-repeat: no-repeat;
+}
+
+.icon-address{
+    background: url('img/address.png');
+    background-repeat: no-repeat;
+}
+
+.icon-sex{
+    background: url('img/gender.png');
+    background-repeat: no-repeat;
+}
+
+.icon-religion{
+    background: url('img/pray.png');
+    background-repeat: no-repeat;
+}
+
+.icon-marriage{
+    background: url('img/wedding-rings.png');
+    background-repeat: no-repeat;
+}
+
+.icon-tall{
+    background: url('img/height.png');
+    background-repeat: no-repeat;
+}
+
+ol.identity{
+    list-style: none;
+    padding-left: 0;
+}
+
+ol.identity > li{
+    margin: 5px 0 5px 0;
+}
+
+ol.skill{
+    padding-left: 1rem;
+}
